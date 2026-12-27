@@ -3,8 +3,8 @@
 *Corresponding author
 
 == Journals
-. J. Cai, *R. Yan*\*, R. Liang, J. Chen, X. Dong. *Pursuit Strategies for Reach-Avoid Games with a Non-Cooperative Target along a Fixed Trajectory*. IEEE Transactions on Aerospace and Electronic Systems, 1-18, 2026. (Accepted) [https://doi.org/10.1109/TAES.2026.3726009].
-. *R. Yan*, R. Zhang, S. Mi, Q. Wang, X. Dong. *Pursuit Strategies for Reach-Avoid Games with Multiple Goal Subregions via Cartesian Ovals*. IEEE Transactions on Automatic Control (*Regular paper*), 1-16, 2026. (Accepted) [https://doi.org/10.1109/TAC.2026.3714263].
+. J. Cai, *R. Yan*\*, R. Liang, J. Chen, X. Dong. *Pursuit Strategies for Reach-Avoid Games with a Non-Cooperative Target along a Fixed Trajectory*. IEEE Transactions on Aerospace and Electronic Systems, 62:16407-16424, 2026. [https://doi.org/10.1109/TAES.2026.3726009].
+. *R. Yan*, R. Zhang, S. Mi, Q. Wang, X. Dong. *Pursuit Strategies for Reach-Avoid Games with Multiple Goal Subregions via Cartesian Ovals*. IEEE Transactions on Automatic Control (*Regular paper*), 71(12): 8123-8138, 2026. [https://doi.org/10.1109/TAC.2026.3714263].
 . R. Liang, *R. Yan*\*, B. Liu, X. Li, J. Chen, X. Dong. *TARA-LLM: A Knowledge-Driven Model for Task Assignment of Multiplayer Reach-Avoid Games*. IEEE Transactions on Industrial Informatics, 22(8):7090-7101, 2026. [https://doi.org/10.1109/TII.2026.3683214].
 . Y. Wang, Z. Zhao, *R. Yan*, X. Duan. *Decoy-Assisted Evasion Against a Pure-Pursuit Pursuer: Analysis and Strategy Design*. IEEE Control Systems Letters, 10:1003-1008, 2026. [https://doi.org/10.1109/LCSYS.2026.3705295].
 . Z. Ma,  H. Liu, *R. Yan*, F. L. Lewis. *Defense Strategy Under Partial Information in One-Versus-One Reach-Avoid Game*. IEEE Transactions on Control Systems Technology, 34(4):2154-2161, 2026. [https://doi.org/10.1109/TCST.2026.3686837].
@@ -34,6 +34,7 @@
 
 
 == Conferences
+. Y. Sun, *R. Yan*\*, C. Pan, X. Dong. *Occluder Edge-Aware BoT-SORT: Robust Multi-Object Tracking for UAV-Based Tracking under Occlusion*. In 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS), 2026. (Accepted).
 . J. Cai, *R. Yan*, R. Liang, S. Mi, X. Dong. *Reach-Avoid Games with a Noncooperative Target Along a Line Segment*. In 20th International Conference on Control & Automation (ICCA), pp. 1924-1929, Almaty, Kazakhstan, Aug. 2026. [https://doi.org/10.1109/ICCA69928.2026.11618262].
 . J. Luo, X. Li, *R. Yan*, Y. Hua, X. Dong. *Collaborative Penetration Algorithm with Dominant Region Analysis Embedded in Deep Reinforcement Learning*. In 19th International Conference on Control & Automation (ICCA), pp. 606-611, Tallinn, Estonia, Sep. 2025. [https://doi.org/10.1109/ICCA65672.2025.11129851].
 . P. Shu, *R. Yan*, Y. Hua, X. Dong. *Collision-Free and Guaranteed Capture Winning Strategies for Reach-Avoid Games with Two Heterogeneous Pursuers and One Evader*. In 19th International Conference on Control & Automation (ICCA), pp. 232-237, Tallinn, Estonia, Sep. 2025. [https://doi.org/10.1109/ICCA65672.2025.11129805].
